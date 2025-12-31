@@ -1,0 +1,681 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+main {
+    width: 100%;
+    height: 990px;
+    position: relative;
+    overflow: hidden;
+}
+
+.sky {
+    width: 100%;
+    height: 70%;
+    background-color: lightblue;
+    position: relative;
+    animation: nightsky 20s linear 0s infinite alternate running;
+}
+
+.clouds {
+    animation: cloudmove 20s ease-in 0s infinite alternate running;
+}
+
+.cloud1 {
+    width: 250px;
+    height: 150px;
+    position: absolute;
+    top: 50px;
+    right: 300px;
+    /*    background-color: antiquewhite;*/
+}
+
+.cir1 {
+    background-color: #fafafa;
+    /*  border: 2px solid #000;*/
+    border-radius: 50%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.cir11 {
+    width: 70px;
+    height: 65px;
+    position: absolute;
+    top: 85px;
+    left: 30px;
+}
+
+.cir12 {
+    width: 75px;
+    height: 75px;
+    position: absolute;
+    top: 55px;
+    left: 70px;
+}
+
+.cir13 {
+    width: 110px;
+    height: 120px;
+    position: absolute;
+    top: 40px;
+    left: 130px;
+}
+
+.cir14 {
+    width: 50px;
+    height: 50px;
+    position: absolute;
+    top: 70px;
+    left: 190px;
+}
+
+.cir15 {
+    width: 75px;
+    height: 70px;
+    position: absolute;
+    top: 100px;
+    left: 210px;
+}
+
+.cir16 {
+    width: 110px;
+    height: 110px;
+    position: absolute;
+    top: 95px;
+    left: 150px;
+}
+
+.cir17 {
+    width: 75px;
+    height: 75px;
+    position: absolute;
+    top: 110px;
+    left: 80px;
+}
+
+.cloud2 {
+    width: 250px;
+    height: 130px;
+    position: absolute;
+    top: 88px;
+    right: 390px;
+    /*    background-color: cornsilk;*/
+}
+
+.cir2 {
+    background-color: #efefef;
+    border-radius: 50%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.cir21 {
+    width: 65px;
+    height: 60px;
+    position: absolute;
+    top: 75px;
+    left: 30px;
+}
+
+.cir22 {
+    width: 75px;
+    height: 75px;
+    position: absolute;
+    top: 55px;
+    left: 70px;
+}
+
+.cir23 {
+    width: 100px;
+    height: 105px;
+    position: absolute;
+    top: 45px;
+    left: 130px;
+}
+
+.cir24 {
+    width: 40px;
+    height: 40px;
+    position: absolute;
+    top: 60px;
+    left: 180px;
+}
+
+.cir25 {
+    width: 60px;
+    height: 55px;
+    position: absolute;
+    top: 85px;
+    left: 190px;
+}
+
+.cir26 {
+    width: 95px;
+    height: 95px;
+    position: absolute;
+    top: 85px;
+    left: 130px;
+}
+
+.cir27 {
+    width: 60px;
+    height: 60px;
+    position: absolute;
+    top: 100px;
+    left: 70px;
+}
+
+.cloud3 {
+    width: 250px;
+    height: 150px;
+    position: absolute;
+    top: 150px;
+    left: 50px;
+    transform: rotateY(180deg);
+}
+
+.cloud4 {
+    width: 250px;
+    height: 150px;
+    position: absolute;
+    top: 280px;
+    left: 500px;
+    transform: rotateY(180deg);
+}
+
+.the-sun {
+    width: 300px;
+    height: 300px;
+    /*    background-color: lightgray;*/
+    position: absolute;
+    top: 10px;
+    left: 250px;
+    animation: sunset 20s linear 0s infinite alternate running forwards;
+    /*    z-index: 11;*/
+}
+
+.sun {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    box-shadow: 0 0 75px 2px orange;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #ffc400;
+}
+
+.lines {
+    width: 0;
+    height: 0;
+    border: 15px solid transparent;
+    border-bottom-color: #ffa700;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.line1 {
+    position: absolute;
+    top: 70px;
+}
+
+.line2 {
+    position: absolute;
+    top: 80.5px;
+    left: 189.5px;
+    transform: rotate(45deg);
+}
+
+.line3 {
+    position: absolute;
+    top: 132px;
+    left: 215px;
+    transform: rotate(90deg);
+}
+
+.line4 {
+    position: absolute;
+    top: 182.5px;
+    left: 193.5px;
+    transform: rotate(135deg);
+}
+
+.line5 {
+    position: absolute;
+    top: 215px;
+    left: 138px;
+    transform: rotate(180deg);
+}
+
+.line6 {
+    position: absolute;
+    top: 193.5px;
+    left: 77.5px;
+    transform: rotate(225deg);
+}
+
+.line7 {
+    position: absolute;
+    top: 132px;
+    left: 55px;
+    transform: rotate(270deg);
+}
+
+.line8 {
+    position: absolute;
+    top: 80.5px;
+    left: 82.5px;
+    transform: rotate(315deg);
+}
+
+.the-moon {
+    width: 200px;
+    height: 250px;
+    /*    background-color: gray;*/
+    position: absolute;
+    bottom: -180px;
+    left: 350px;
+    transform: rotate(-30deg);
+    animation: moonrise 20s linear 0s infinite alternate running;
+    /*    z-index: 10;*/
+}
+
+
+
+.mooncircle {
+    width: 150px;
+    height: 140px;
+    border-radius: 50%;
+    position: absolute;
+    top: 70px;
+    left: 20px;
+    box-shadow: -35px 0 0 0 #fffbfb;
+}
+
+.ground {
+    width: 100%;
+    height: 30%;
+    background-color: #69a247;
+    position: relative;
+    animation: nightground 20s linear 0s infinite alternate running;
+}
+
+.bushes1 {
+    width: 240px;
+    height: 150px;
+    position: absolute;
+    left: 94px;
+    bottom: 297px;
+    overflow: hidden;
+}
+
+.bush1 {
+    background-color: #41980a;
+    border-radius: 50%;
+}
+
+.bushes2 {
+    width: 240px;
+    height: 150px;
+    position: absolute;
+    left: 145px;
+    bottom: 280px;
+    overflow: hidden;
+}
+
+.bush2 {
+    background-color: rgb(130, 178, 99);
+    border-radius: 50%;
+}
+
+.bushes3 {
+    width: 240px;
+    height: 150px;
+    position: absolute;
+    right: 94px;
+    bottom: 190px;
+    overflow: hidden;
+    transform: rotateY(180deg);
+}
+
+.bushes4 {
+    width: 240px;
+    height: 150px;
+    position: absolute;
+    right: 140px;
+    bottom: 180px;
+    overflow: hidden;
+    transform: rotateY(180deg);
+}
+
+.bush11 {
+    width: 65px;
+    height: 75px;
+    position: absolute;
+    bottom: -10px;
+    left: 0px;
+    transform: rotate(-10deg);
+}
+
+.bush12 {
+    width: 60px;
+    height: 85px;
+    position: absolute;
+    top: 45px;
+    left: 20px;
+    transform: rotate(-22deg);
+}
+
+.bush13 {
+    width: 90px;
+    height: 120px;
+    position: absolute;
+    top: 0;
+    left: 50px;
+}
+
+.bush14 {
+    width: 65px;
+    height: 80px;
+    position: absolute;
+    bottom: 10px;
+    left: 120px;
+    transform: rotate(20deg);
+}
+
+.bush15 {
+    width: 80px;
+    height: 150px;
+    position: absolute;
+    bottom: -80px;
+    right: 30px;
+    transform: rotate(60deg);
+}
+
+.bush16 {
+    width: 105px;
+    height: 100px;
+    position: absolute;
+    bottom: -18px;
+    left: 45px;
+}
+
+.bushes5 {
+    width: 240px;
+    height: 150px;
+    position: absolute;
+    right: 500px;
+    bottom: 200px;
+    overflow: hidden;
+    z-index: 3;
+}
+
+.bush3 {
+    background-color: #4b951d;
+    border-radius: 50%;
+}
+
+.bush21 {
+    width: 70px;
+    height: 75px;
+    position: absolute;
+    bottom: -30px;
+    left: 0;
+}
+
+.bush22 {
+    width: 80px;
+    height: 95px;
+    position: absolute;
+    bottom: 20px;
+    left: 10px;
+    transform: rotate(-20deg);
+}
+
+.bush23 {
+    width: 80px;
+    height: 90px;
+    position: absolute;
+    bottom: 60px;
+    left: 70px;
+}
+
+.bush24 {
+    width: 80px;
+    height: 75px;
+    position: absolute;
+    bottom: 40px;
+    left: 120px;
+}
+
+.bush25 {
+    width: 90px;
+    height: 100px;
+    position: absolute;
+    bottom: -30px;
+    left: 145px;
+    transform: rotate(50deg);
+}
+
+.bush26 {
+    width: 120px;
+    height: 120px;
+    position: absolute;
+    bottom: -20px;
+    left: 50px;
+}
+
+.tree {
+    width: 320px;
+    height: 400px;
+    position: absolute;
+    right: 400px;
+    bottom: 250px
+}
+
+.leaves {
+    background-color: rgb(120, 167, 90);
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 1;
+}
+
+.leaf1 {
+    width: 90px;
+    height: 100px;
+    border-radius: 50%;
+    position: absolute;
+    left: 100px;
+}
+
+.leaf2 {
+    width: 90px;
+    height: 100px;
+    border-radius: 50%;
+    position: absolute;
+    top: 130px;
+    left: 70px;
+}
+
+.leaf3 {
+    width: 120px;
+    height: 140px;
+    border-radius: 50%;
+    position: absolute;
+    top: 70px;
+    left: 125px;
+}
+
+.leaf4 {
+    width: 150px;
+    height: 140px;
+    border-radius: 50%;
+    position: absolute;
+    top: 100px;
+    left: 200px;
+}
+
+.leaf5 {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    position: absolute;
+    top: 170px;
+    left: 250px;
+}
+
+.leaf6 {
+    width: 95px;
+    height: 105px;
+    border-radius: 50%;
+    position: absolute;
+    left: 200px;
+}
+
+.leaf7 {
+    width: 95px;
+    height: 105px;
+    border-radius: 50%;
+    position: absolute;
+    left: 150px;
+}
+
+.leaf8 {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    position: absolute;
+    top: 150px;
+    left: 130px;
+}
+
+
+.log {
+    width: 70px;
+    height: 240px;
+    background-color: #694b36;
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 0
+}
+
+@keyframes sunset {
+    0% {
+        top: 0;
+    }
+
+    11% {
+        top: 0;
+    }
+
+    70% {
+        top: 100%;
+    }
+
+    80% {
+        top: 100%;
+    }
+
+    90% {
+        top: 100%;
+    }
+
+    100% {
+        top: 100%;
+    }
+}
+
+@keyframes moonrise {
+    0% {
+        bottom: -27%;
+    }
+
+    10% {
+        bottom: -27%;
+    }
+
+    20% {
+        bottom: -27%;
+    }
+
+    30% {
+        bottom: -27%;
+    }
+
+    45% {
+        bottom: -27%;
+    }
+
+    50% {
+        bottom: -27%;
+    }
+
+    61% {
+        bottom: -27%;
+    }
+
+    70% {
+        bottom: 70%;
+    }
+
+    85% {
+        bottom: 70%;
+    }
+
+    90% {
+        bottom: 70%;
+    }
+
+    100% {
+        bottom: 70%;
+    }
+}
+
+@keyframes cloudmove {
+    0% {
+        transform: translate(0);
+    }
+
+    60% {
+        transform: translate(0);
+    }
+
+    100% {
+        transform: translate(100%);
+    }
+}
+
+
+@keyframes nightsky {
+    from {
+        background-color: lightblue;
+    }
+
+    to {
+        background-color: #10105f;
+    }
+}
+
+@keyframes nightground {
+    from {
+        background-color: #69a247;
+    }
+
+    to {
+        background-color: #234e0e;
+    }
+}
